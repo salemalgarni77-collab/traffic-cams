@@ -1,0 +1,2401 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_38b96fd0d873072e9d3abcbdf7a2e65e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_38b96fd0d873072e9d3abcbdf7a2e65e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_38b96fd0d873072e9d3abcbdf7a2e65e = L.map(
+                "map_38b96fd0d873072e9d3abcbdf7a2e65e",
+                {
+                    center: [39.8283, -98.5795],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_bf8c6e3958207d47f86707ee07fddf7a = L.tileLayer(
+                "https://mt1.google.com/vt/lyrs=m\u0026x={x}\u0026y={y}\u0026z={z}\u0026key=YOUR_API_KEY",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Google Maps",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_bf8c6e3958207d47f86707ee07fddf7a.addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+            var circle_marker_d9301c0aea01352a66f45785cfbfb109 = L.circleMarker(
+                [30.535104999999998, -88.23953],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_0fda9e832287c04f29a9d089a83af1b3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fb1800395e5ae7e1dfbaa2e70520ba93 = $(`<div id="html_fb1800395e5ae7e1dfbaa2e70520ba93" style="width: 100.0%; height: 100.0%;"><b>I-10 McDonald Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/31385/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_0fda9e832287c04f29a9d089a83af1b3.setContent(html_fb1800395e5ae7e1dfbaa2e70520ba93);
+            
+        
+
+        circle_marker_d9301c0aea01352a66f45785cfbfb109.bindPopup(popup_0fda9e832287c04f29a9d089a83af1b3)
+        ;
+
+        
+    
+    
+            var circle_marker_4998afe7cccfd8553667bade12db7d47 = L.circleMarker(
+                [30.544058, -88.224075],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_e299d993e611c8d189096fda7ab1db55 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e7fcb4d13ee3c073fcbf229ee5198774 = $(`<div id="html_e7fcb4d13ee3c073fcbf229ee5198774" style="width: 100.0%; height: 100.0%;"><b>I-10 MM 11.7</b><br><a href='https://api.algotraffic.com/v4/Cameras/31384/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_e299d993e611c8d189096fda7ab1db55.setContent(html_e7fcb4d13ee3c073fcbf229ee5198774);
+            
+        
+
+        circle_marker_4998afe7cccfd8553667bade12db7d47.bindPopup(popup_e299d993e611c8d189096fda7ab1db55)
+        ;
+
+        
+    
+    
+            var circle_marker_a2edfe024768f9de0bbc14175194d27f = L.circleMarker(
+                [30.550528, -88.21657599999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_ab68548941a7d3c09cab05fc462325ea = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bef9b8f6a1e81e73a79ac600ec677e99 = $(`<div id="html_bef9b8f6a1e81e73a79ac600ec677e99" style="width: 100.0%; height: 100.0%;"><b>I-10 MM 12.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/31382/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_ab68548941a7d3c09cab05fc462325ea.setContent(html_bef9b8f6a1e81e73a79ac600ec677e99);
+            
+        
+
+        circle_marker_a2edfe024768f9de0bbc14175194d27f.bindPopup(popup_ab68548941a7d3c09cab05fc462325ea)
+        ;
+
+        
+    
+    
+            var circle_marker_dd17f73d8d6f2fe1b3e6bba80cb79405 = L.circleMarker(
+                [30.549529999999997, -88.21481999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_7b77c2c1327817a1eb30cd5b0e46e99c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a93b1fd3515627d1df929a0d7e1ee728 = $(`<div id="html_a93b1fd3515627d1df929a0d7e1ee728" style="width: 100.0%; height: 100.0%;"><b>I-10 MM 12.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/31383/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_7b77c2c1327817a1eb30cd5b0e46e99c.setContent(html_a93b1fd3515627d1df929a0d7e1ee728);
+            
+        
+
+        circle_marker_dd17f73d8d6f2fe1b3e6bba80cb79405.bindPopup(popup_7b77c2c1327817a1eb30cd5b0e46e99c)
+        ;
+
+        
+    
+    
+            var circle_marker_b7a3bacecd69bc82654ddbd85740be4a = L.circleMarker(
+                [30.55903, -88.20232],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_821cdde4900c218d1cc0d27315b06551 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_dea509579d81d442cb584d2704306e68 = $(`<div id="html_dea509579d81d442cb584d2704306e68" style="width: 100.0%; height: 100.0%;"><b>I-10 Theodore-Dawes Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/31378/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_821cdde4900c218d1cc0d27315b06551.setContent(html_dea509579d81d442cb584d2704306e68);
+            
+        
+
+        circle_marker_b7a3bacecd69bc82654ddbd85740be4a.bindPopup(popup_821cdde4900c218d1cc0d27315b06551)
+        ;
+
+        
+    
+    
+            var circle_marker_43ddba90d3132a859546a5be8401b81d = L.circleMarker(
+                [30.566899999999997, -88.19196],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_72948d92464471e5f5e45ee216d29413 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_456feb37cb60ef2d13e63ba6d56cf8e4 = $(`<div id="html_456feb37cb60ef2d13e63ba6d56cf8e4" style="width: 100.0%; height: 100.0%;"><b>I-10 Theodore Dawes Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/6234/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_72948d92464471e5f5e45ee216d29413.setContent(html_456feb37cb60ef2d13e63ba6d56cf8e4);
+            
+        
+
+        circle_marker_43ddba90d3132a859546a5be8401b81d.bindPopup(popup_72948d92464471e5f5e45ee216d29413)
+        ;
+
+        
+    
+    
+            var circle_marker_693e44d70cad38cb89b33e7a3b981b4c = L.circleMarker(
+                [30.573999999999998, -88.18249999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_32d626f0f5076839f39f9da2d55af52a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_29ad8657128bcb3c58bc133cde78c31b = $(`<div id="html_29ad8657128bcb3c58bc133cde78c31b" style="width: 100.0%; height: 100.0%;"><b>I-10 Carol Plantation Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/6233/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_32d626f0f5076839f39f9da2d55af52a.setContent(html_29ad8657128bcb3c58bc133cde78c31b);
+            
+        
+
+        circle_marker_693e44d70cad38cb89b33e7a3b981b4c.bindPopup(popup_32d626f0f5076839f39f9da2d55af52a)
+        ;
+
+        
+    
+    
+            var circle_marker_8919d17fe466d81a479c565b9d05caf8 = L.circleMarker(
+                [30.582894999999997, -88.16614],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_3f24a267a5c62ed010cc3a0a098e1587 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8b045eec839dfb8b5a4ab789f07ddf42 = $(`<div id="html_8b045eec839dfb8b5a4ab789f07ddf42" style="width: 100.0%; height: 100.0%;"><b>I-10 US 90</b><br><a href='https://api.algotraffic.com/v4/Cameras/6232/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_3f24a267a5c62ed010cc3a0a098e1587.setContent(html_8b045eec839dfb8b5a4ab789f07ddf42);
+            
+        
+
+        circle_marker_8919d17fe466d81a479c565b9d05caf8.bindPopup(popup_3f24a267a5c62ed010cc3a0a098e1587)
+        ;
+
+        
+    
+    
+            var circle_marker_68caddab64aa5bc5d8601b6fc8c40479 = L.circleMarker(
+                [30.588717, -88.15856],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_c37d3e5953213198ad62f6e2568cbac1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2f498d0d8689a617b5d96c595dfab72b = $(`<div id="html_2f498d0d8689a617b5d96c595dfab72b" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 16.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/6231/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_c37d3e5953213198ad62f6e2568cbac1.setContent(html_2f498d0d8689a617b5d96c595dfab72b);
+            
+        
+
+        circle_marker_68caddab64aa5bc5d8601b6fc8c40479.bindPopup(popup_c37d3e5953213198ad62f6e2568cbac1)
+        ;
+
+        
+    
+    
+            var circle_marker_0cbd1e8323b40f69c616942592614401 = L.circleMarker(
+                [30.595799999999997, -88.1548],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_71331857e12172d4828e7d9e86676a9c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b1e41a79df4a2dec472129c9bc3f5cef = $(`<div id="html_b1e41a79df4a2dec472129c9bc3f5cef" style="width: 100.0%; height: 100.0%;"><b>I-10 AL 193</b><br><a href='https://api.algotraffic.com/v4/Cameras/6230/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_71331857e12172d4828e7d9e86676a9c.setContent(html_b1e41a79df4a2dec472129c9bc3f5cef);
+            
+        
+
+        circle_marker_0cbd1e8323b40f69c616942592614401.bindPopup(popup_71331857e12172d4828e7d9e86676a9c)
+        ;
+
+        
+    
+    
+            var circle_marker_1854a18b58c77c527f8e90c8c3bc0a49 = L.circleMarker(
+                [30.608999999999998, -88.1452],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_7f8df4e1bed4e75e3f2efce3780238bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7ff04dc88e5ba46c387d03c308f6010d = $(`<div id="html_7ff04dc88e5ba46c387d03c308f6010d" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 18.1</b><br><a href='https://api.algotraffic.com/v4/Cameras/6229/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_7f8df4e1bed4e75e3f2efce3780238bb.setContent(html_7ff04dc88e5ba46c387d03c308f6010d);
+            
+        
+
+        circle_marker_1854a18b58c77c527f8e90c8c3bc0a49.bindPopup(popup_7f8df4e1bed4e75e3f2efce3780238bb)
+        ;
+
+        
+    
+    
+            var circle_marker_d86cabd08d43dae92ede043e0a554284 = L.circleMarker(
+                [30.617199999999997, -88.1374],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_1f6713c7db447878e3a78245839ea8bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5ff321303fc918424b23ccc74991d339 = $(`<div id="html_5ff321303fc918424b23ccc74991d339" style="width: 100.0%; height: 100.0%;"><b>I-10 Riviere Du Chien Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/6228/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_1f6713c7db447878e3a78245839ea8bb.setContent(html_5ff321303fc918424b23ccc74991d339);
+            
+        
+
+        circle_marker_d86cabd08d43dae92ede043e0a554284.bindPopup(popup_1f6713c7db447878e3a78245839ea8bb)
+        ;
+
+        
+    
+    
+            var circle_marker_a199f11ef6ed6e2ce42e325941dd73d0 = L.circleMarker(
+                [30.6226, -88.12989999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_c67a5e990c4f3e6b227255b23db64882 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f73b3eb25ee2c95c37c09373bb558392 = $(`<div id="html_f73b3eb25ee2c95c37c09373bb558392" style="width: 100.0%; height: 100.0%;"><b>I-10 Montlimar Creek</b><br><a href='https://api.algotraffic.com/v4/Cameras/6227/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_c67a5e990c4f3e6b227255b23db64882.setContent(html_f73b3eb25ee2c95c37c09373bb558392);
+            
+        
+
+        circle_marker_a199f11ef6ed6e2ce42e325941dd73d0.bindPopup(popup_c67a5e990c4f3e6b227255b23db64882)
+        ;
+
+        
+    
+    
+            var circle_marker_4919990f5dde9ad010ec01e56852ecfa = L.circleMarker(
+                [30.6288, -88.11619999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_ea0014cf72051a19eec54b62cbd5460e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1dbf6ba595c8630873c2759eb4c90d12 = $(`<div id="html_1dbf6ba595c8630873c2759eb4c90d12" style="width: 100.0%; height: 100.0%;"><b>I-10 I-65 Interchange</b><br><a href='https://api.algotraffic.com/v4/Cameras/6226/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_ea0014cf72051a19eec54b62cbd5460e.setContent(html_1dbf6ba595c8630873c2759eb4c90d12);
+            
+        
+
+        circle_marker_4919990f5dde9ad010ec01e56852ecfa.bindPopup(popup_ea0014cf72051a19eec54b62cbd5460e)
+        ;
+
+        
+    
+    
+            var circle_marker_35b90a8c0d3825f22ac11ee71b58b665 = L.circleMarker(
+                [30.625747999999998, -88.11876],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_509b67f95b75b41b27470314095bc957 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e21c48d48b31f67769564ea9fca54f7d = $(`<div id="html_e21c48d48b31f67769564ea9fca54f7d" style="width: 100.0%; height: 100.0%;"><b>I-10 I-65 N</b><br><a href='https://api.algotraffic.com/v4/Cameras/31353/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_509b67f95b75b41b27470314095bc957.setContent(html_e21c48d48b31f67769564ea9fca54f7d);
+            
+        
+
+        circle_marker_35b90a8c0d3825f22ac11ee71b58b665.bindPopup(popup_509b67f95b75b41b27470314095bc957)
+        ;
+
+        
+    
+    
+            var circle_marker_4d67e28e7f043771fa898b51c6afd895 = L.circleMarker(
+                [30.639999999999997, -88.08919999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_1862f3ff3a15b3e8e835844f9229855e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_492da09c808792f632d1c04c99e9555f = $(`<div id="html_492da09c808792f632d1c04c99e9555f" style="width: 100.0%; height: 100.0%;"><b>I-10 Dauphin Island Parkway</b><br><a href='https://api.algotraffic.com/v4/Cameras/6223/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_1862f3ff3a15b3e8e835844f9229855e.setContent(html_492da09c808792f632d1c04c99e9555f);
+            
+        
+
+        circle_marker_4d67e28e7f043771fa898b51c6afd895.bindPopup(popup_1862f3ff3a15b3e8e835844f9229855e)
+        ;
+
+        
+    
+    
+            var circle_marker_51ff8b58be56389b442d02877d85627b = L.circleMarker(
+                [30.648799999999998, -88.07549999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_3ef1684c3da1f21ce49365ea7182cc14 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3c0c1e1c9c6ce0319763d3b7be76beff = $(`<div id="html_3c0c1e1c9c6ce0319763d3b7be76beff" style="width: 100.0%; height: 100.0%;"><b>I-10 Michigan Avenue</b><br><a href='https://api.algotraffic.com/v4/Cameras/6222/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_3ef1684c3da1f21ce49365ea7182cc14.setContent(html_3c0c1e1c9c6ce0319763d3b7be76beff);
+            
+        
+
+        circle_marker_51ff8b58be56389b442d02877d85627b.bindPopup(popup_3ef1684c3da1f21ce49365ea7182cc14)
+        ;
+
+        
+    
+    
+            var circle_marker_bb0e946b1a34d5f57e440832613d6ef0 = L.circleMarker(
+                [30.6605, -88.0586],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_15c3a2ada91a533f8a911cd45bf41cbb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3b039d1df81bd3c694b4d6a78abc2b46 = $(`<div id="html_3b039d1df81bd3c694b4d6a78abc2b46" style="width: 100.0%; height: 100.0%;"><b>I-10 Broad Street</b><br><a href='https://api.algotraffic.com/v4/Cameras/6221/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_15c3a2ada91a533f8a911cd45bf41cbb.setContent(html_3b039d1df81bd3c694b4d6a78abc2b46);
+            
+        
+
+        circle_marker_bb0e946b1a34d5f57e440832613d6ef0.bindPopup(popup_15c3a2ada91a533f8a911cd45bf41cbb)
+        ;
+
+        
+    
+    
+            var circle_marker_09a512e5bcfeef8c61bd4c7d279b5f58 = L.circleMarker(
+                [30.6645, -88.05239999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_14bc9a427b69cdfd51f06c04fc7e7f56 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_76dfc1e8ffec701785576b90a41afe03 = $(`<div id="html_76dfc1e8ffec701785576b90a41afe03" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 25</b><br><a href='https://api.algotraffic.com/v4/Cameras/6220/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_14bc9a427b69cdfd51f06c04fc7e7f56.setContent(html_76dfc1e8ffec701785576b90a41afe03);
+            
+        
+
+        circle_marker_09a512e5bcfeef8c61bd4c7d279b5f58.bindPopup(popup_14bc9a427b69cdfd51f06c04fc7e7f56)
+        ;
+
+        
+    
+    
+            var circle_marker_258a1053960ed62a0d7de86ca13dc608 = L.circleMarker(
+                [30.671, -88.0466],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_853993cb3d82c7f2b5bff32686aa0430 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_946c6c6a6f692d552283ad70fc3d4a16 = $(`<div id="html_946c6c6a6f692d552283ad70fc3d4a16" style="width: 100.0%; height: 100.0%;"><b>I-10 Virginia Street</b><br><a href='https://api.algotraffic.com/v4/Cameras/6219/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_853993cb3d82c7f2b5bff32686aa0430.setContent(html_946c6c6a6f692d552283ad70fc3d4a16);
+            
+        
+
+        circle_marker_258a1053960ed62a0d7de86ca13dc608.bindPopup(popup_853993cb3d82c7f2b5bff32686aa0430)
+        ;
+
+        
+    
+    
+            var circle_marker_2a51d1d60ae7994b0caa5728a6232447 = L.circleMarker(
+                [30.675635999999997, -88.04414],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_765feb08b68e8e717743a11694774727 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ee7841837e935f57c1c0166fc36429c2 = $(`<div id="html_ee7841837e935f57c1c0166fc36429c2" style="width: 100.0%; height: 100.0%;"><b>I-10 </b><br><a href='https://api.algotraffic.com/v4/Cameras/31553/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_765feb08b68e8e717743a11694774727.setContent(html_ee7841837e935f57c1c0166fc36429c2);
+            
+        
+
+        circle_marker_2a51d1d60ae7994b0caa5728a6232447.bindPopup(popup_765feb08b68e8e717743a11694774727)
+        ;
+
+        
+    
+    
+            var circle_marker_807e83216b3526469f37676e5be342a3 = L.circleMarker(
+                [30.683297999999997, -88.04191999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_6277259a87d8922be0213b639e93e1c3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7fbf4c1de96bad85d837a135059f3843 = $(`<div id="html_7fbf4c1de96bad85d837a135059f3843" style="width: 100.0%; height: 100.0%;"><b>I-10 Exit 26 A Ramp</b><br><a href='https://api.algotraffic.com/v4/Cameras/31368/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_6277259a87d8922be0213b639e93e1c3.setContent(html_7fbf4c1de96bad85d837a135059f3843);
+            
+        
+
+        circle_marker_807e83216b3526469f37676e5be342a3.bindPopup(popup_6277259a87d8922be0213b639e93e1c3)
+        ;
+
+        
+    
+    
+            var circle_marker_a124afe2f8eeed030ff6f89128ea7ef1 = L.circleMarker(
+                [30.687849999999997, -88.04151999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_3aae41c98485e1e659d30697b18e929e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_853172e3580e7e7cbdbca64fea11dfec = $(`<div id="html_853172e3580e7e7cbdbca64fea11dfec" style="width: 100.0%; height: 100.0%;"><b>I-10 West Wallace Tunnel Portal</b><br><a href='https://api.algotraffic.com/v4/Cameras/6215/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_3aae41c98485e1e659d30697b18e929e.setContent(html_853172e3580e7e7cbdbca64fea11dfec);
+            
+        
+
+        circle_marker_a124afe2f8eeed030ff6f89128ea7ef1.bindPopup(popup_3aae41c98485e1e659d30697b18e929e)
+        ;
+
+        
+    
+    
+            var circle_marker_9ee507654d37f88e4f28f9e6d0aa965b = L.circleMarker(
+                [30.689234, -88.0401],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_c7e9615a50d3bf6e9150455a146180f4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_61345681cfae0ca259d757944b6b61ed = $(`<div id="html_61345681cfae0ca259d757944b6b61ed" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 26.9 Westbound</b><br><a href='https://api.algotraffic.com/v4/Cameras/6463/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_c7e9615a50d3bf6e9150455a146180f4.setContent(html_61345681cfae0ca259d757944b6b61ed);
+            
+        
+
+        circle_marker_9ee507654d37f88e4f28f9e6d0aa965b.bindPopup(popup_c7e9615a50d3bf6e9150455a146180f4)
+        ;
+
+        
+    
+    
+            var circle_marker_1bfad9d15b0f6312c2c0ca185a34383c = L.circleMarker(
+                [30.688931999999998, -88.03963499999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_4b03327544d32f7712a37199abc10e95 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b0376c1e8a7caf807288ed4f90055246 = $(`<div id="html_b0376c1e8a7caf807288ed4f90055246" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 26.9 EB</b><br><a href='https://api.algotraffic.com/v4/Cameras/30875/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_4b03327544d32f7712a37199abc10e95.setContent(html_b0376c1e8a7caf807288ed4f90055246);
+            
+        
+
+        circle_marker_1bfad9d15b0f6312c2c0ca185a34383c.bindPopup(popup_4b03327544d32f7712a37199abc10e95)
+        ;
+
+        
+    
+    
+            var circle_marker_a1478cfe0b78f720263acba9cd955eda = L.circleMarker(
+                [30.690019999999997, -88.03757],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_eb61a652187a979e7ff15cbda0bb238f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_35a7207dd841c0a51a04b0a693cdc998 = $(`<div id="html_35a7207dd841c0a51a04b0a693cdc998" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.0</b><br><a href='https://api.algotraffic.com/v4/Cameras/6464/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_eb61a652187a979e7ff15cbda0bb238f.setContent(html_35a7207dd841c0a51a04b0a693cdc998);
+            
+        
+
+        circle_marker_a1478cfe0b78f720263acba9cd955eda.bindPopup(popup_eb61a652187a979e7ff15cbda0bb238f)
+        ;
+
+        
+    
+    
+            var circle_marker_ccdb895af486776a9a0630b055546ef4 = L.circleMarker(
+                [30.689049999999998, -88.037476],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a1317a606c6dc14d6853adc0ed8cc036 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5c66bc9b779601c4e1c4692ac5d2c553 = $(`<div id="html_5c66bc9b779601c4e1c4692ac5d2c553" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.0 EB</b><br><a href='https://api.algotraffic.com/v4/Cameras/31325/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a1317a606c6dc14d6853adc0ed8cc036.setContent(html_5c66bc9b779601c4e1c4692ac5d2c553);
+            
+        
+
+        circle_marker_ccdb895af486776a9a0630b055546ef4.bindPopup(popup_a1317a606c6dc14d6853adc0ed8cc036)
+        ;
+
+        
+    
+    
+            var circle_marker_9fd513f0462e3f63ab00d58d4ec17c2c = L.circleMarker(
+                [30.689694999999997, -88.03409599999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_5e7d6cb83ecba2f265672d10d4c47517 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_44ae5327c31e55a06f92387843b91269 = $(`<div id="html_44ae5327c31e55a06f92387843b91269" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.2</b><br><a href='https://api.algotraffic.com/v4/Cameras/30874/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_5e7d6cb83ecba2f265672d10d4c47517.setContent(html_44ae5327c31e55a06f92387843b91269);
+            
+        
+
+        circle_marker_9fd513f0462e3f63ab00d58d4ec17c2c.bindPopup(popup_5e7d6cb83ecba2f265672d10d4c47517)
+        ;
+
+        
+    
+    
+            var circle_marker_af6ac50573fe040ad22b7cdc380b5390 = L.circleMarker(
+                [30.690953999999998, -88.03396599999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a9c383d2d355816cdc1e07341b1d9941 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e00a0eb32bef94c377b6f275f2e1cc54 = $(`<div id="html_e00a0eb32bef94c377b6f275f2e1cc54" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.2</b><br><a href='https://api.algotraffic.com/v4/Cameras/6466/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a9c383d2d355816cdc1e07341b1d9941.setContent(html_e00a0eb32bef94c377b6f275f2e1cc54);
+            
+        
+
+        circle_marker_af6ac50573fe040ad22b7cdc380b5390.bindPopup(popup_a9c383d2d355816cdc1e07341b1d9941)
+        ;
+
+        
+    
+    
+            var circle_marker_1e13231cb56acef41d6ff77cc9f3bbf9 = L.circleMarker(
+                [30.691542, -88.03161999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_5a5770eb842e1ca7bd95e3db71362cb1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4741c2e182207931be834e148c8854ad = $(`<div id="html_4741c2e182207931be834e148c8854ad" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/6452/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_5a5770eb842e1ca7bd95e3db71362cb1.setContent(html_4741c2e182207931be834e148c8854ad);
+            
+        
+
+        circle_marker_1e13231cb56acef41d6ff77cc9f3bbf9.bindPopup(popup_5a5770eb842e1ca7bd95e3db71362cb1)
+        ;
+
+        
+    
+    
+            var circle_marker_3b7000e128b8f329d92ab8f5a9dca740 = L.circleMarker(
+                [30.691464999999997, -88.03009],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_77014211758bf1b664a62b254824cde9 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_207d6c0ae8acbf4ee01fbffaa9eed3fc = $(`<div id="html_207d6c0ae8acbf4ee01fbffaa9eed3fc" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 27.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/6204/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_77014211758bf1b664a62b254824cde9.setContent(html_207d6c0ae8acbf4ee01fbffaa9eed3fc);
+            
+        
+
+        circle_marker_3b7000e128b8f329d92ab8f5a9dca740.bindPopup(popup_77014211758bf1b664a62b254824cde9)
+        ;
+
+        
+    
+    
+            var circle_marker_66e487af027321ff10e3862b41dded76 = L.circleMarker(
+                [30.691633, -88.03045999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_bb89e8ce22877792421641bfeee637cc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4fb0d8c9a6efe677ab028cd009c39a7f = $(`<div id="html_4fb0d8c9a6efe677ab028cd009c39a7f" style="width: 100.0%; height: 100.0%;"><b>I-10 East Wallace Tunnel Portal</b><br><a href='https://api.algotraffic.com/v4/Cameras/6179/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_bb89e8ce22877792421641bfeee637cc.setContent(html_4fb0d8c9a6efe677ab028cd009c39a7f);
+            
+        
+
+        circle_marker_66e487af027321ff10e3862b41dded76.bindPopup(popup_bb89e8ce22877792421641bfeee637cc)
+        ;
+
+        
+    
+    
+            var circle_marker_bf0d674c0edaad735d1aa08292a8d5ed = L.circleMarker(
+                [30.691174999999998, -88.02629],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_e9ca98cb8af1ad013bd5321d96b502a7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f6e9c430cfea9a7e9e245d33724d819c = $(`<div id="html_f6e9c430cfea9a7e9e245d33724d819c" style="width: 100.0%; height: 100.0%;"><b>I-10 US 90/US 98</b><br><a href='https://api.algotraffic.com/v4/Cameras/6203/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_e9ca98cb8af1ad013bd5321d96b502a7.setContent(html_f6e9c430cfea9a7e9e245d33724d819c);
+            
+        
+
+        circle_marker_bf0d674c0edaad735d1aa08292a8d5ed.bindPopup(popup_e9ca98cb8af1ad013bd5321d96b502a7)
+        ;
+
+        
+    
+    
+            var circle_marker_d8b62dc88360c48bb927eb635f07294d = L.circleMarker(
+                [30.691799999999997, -88.0262],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_5c57f6e56ea6afec9b2c265c9b0ecfdb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3f4f9cabbb45751f46909a977117e8e7 = $(`<div id="html_3f4f9cabbb45751f46909a977117e8e7" style="width: 100.0%; height: 100.0%;"><b>I-10 US 90/US 98</b><br><a href='https://api.algotraffic.com/v4/Cameras/6202/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_5c57f6e56ea6afec9b2c265c9b0ecfdb.setContent(html_3f4f9cabbb45751f46909a977117e8e7);
+            
+        
+
+        circle_marker_d8b62dc88360c48bb927eb635f07294d.bindPopup(popup_5c57f6e56ea6afec9b2c265c9b0ecfdb)
+        ;
+
+        
+    
+    
+            var circle_marker_0cada5f015ae4e44d89b1e7b8d6d7f42 = L.circleMarker(
+                [30.629987999999997, -88.11784999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_7f50fadc49f1fba20dfaabf3c0b59329 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8f0b7a3a42caa8cffac58c090b23122a = $(`<div id="html_8f0b7a3a42caa8cffac58c090b23122a" style="width: 100.0%; height: 100.0%;"><b>I-65 I-10 Interchange</b><br><a href='https://api.algotraffic.com/v4/Cameras/6254/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_7f50fadc49f1fba20dfaabf3c0b59329.setContent(html_8f0b7a3a42caa8cffac58c090b23122a);
+            
+        
+
+        circle_marker_0cada5f015ae4e44d89b1e7b8d6d7f42.bindPopup(popup_7f50fadc49f1fba20dfaabf3c0b59329)
+        ;
+
+        
+    
+    
+            var circle_marker_a6302bdbb359d3c6d784c3c7ac63fe73 = L.circleMarker(
+                [30.641219999999997, -88.11832],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_b18e539d80a52ca7345158dae31eb3d1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_abed737dc7c810c4898e260cb38737a8 = $(`<div id="html_abed737dc7c810c4898e260cb38737a8" style="width: 100.0%; height: 100.0%;"><b>I-65 Halls Mill Road</b><br><a href='https://api.algotraffic.com/v4/Cameras/31304/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_b18e539d80a52ca7345158dae31eb3d1.setContent(html_abed737dc7c810c4898e260cb38737a8);
+            
+        
+
+        circle_marker_a6302bdbb359d3c6d784c3c7ac63fe73.bindPopup(popup_b18e539d80a52ca7345158dae31eb3d1)
+        ;
+
+        
+    
+    
+            var circle_marker_66c00ac16a1e9d0fec74b531da5ef244 = L.circleMarker(
+                [30.648462, -88.12096],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_35581c710ba8091a3d89c9a4b7cbd32c = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2b3a1bc4d8cd3668a474c4a2ff5538df = $(`<div id="html_2b3a1bc4d8cd3668a474c4a2ff5538df" style="width: 100.0%; height: 100.0%;"><b>I-65 US 90/Government Blvd</b><br><a href='https://api.algotraffic.com/v4/Cameras/31311/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_35581c710ba8091a3d89c9a4b7cbd32c.setContent(html_2b3a1bc4d8cd3668a474c4a2ff5538df);
+            
+        
+
+        circle_marker_66c00ac16a1e9d0fec74b531da5ef244.bindPopup(popup_35581c710ba8091a3d89c9a4b7cbd32c)
+        ;
+
+        
+    
+    
+            var circle_marker_504d5d0ce890d504f5d640fb090a4dce = L.circleMarker(
+                [30.661602, -88.12630999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a70915fd3909c0a6daf60d64ca1a5bef = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_934618c6541d30fb057b17fd160964d5 = $(`<div id="html_934618c6541d30fb057b17fd160964d5" style="width: 100.0%; height: 100.0%;"><b>I-65 Cottage Hill Road</b><br><a href='https://api.algotraffic.com/v4/Cameras/6257/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a70915fd3909c0a6daf60d64ca1a5bef.setContent(html_934618c6541d30fb057b17fd160964d5);
+            
+        
+
+        circle_marker_504d5d0ce890d504f5d640fb090a4dce.bindPopup(popup_a70915fd3909c0a6daf60d64ca1a5bef)
+        ;
+
+        
+    
+    
+            var circle_marker_8788c3593175d7431629786152c85820 = L.circleMarker(
+                [30.676233, -88.127335],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_51569247c1197f893e6a7fdc6b63cb82 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a04ce95faa1cd6e8845a7aba0564d956 = $(`<div id="html_a04ce95faa1cd6e8845a7aba0564d956" style="width: 100.0%; height: 100.0%;"><b>I-65 Airport Boulevard</b><br><a href='https://api.algotraffic.com/v4/Cameras/6258/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_51569247c1197f893e6a7fdc6b63cb82.setContent(html_a04ce95faa1cd6e8845a7aba0564d956);
+            
+        
+
+        circle_marker_8788c3593175d7431629786152c85820.bindPopup(popup_51569247c1197f893e6a7fdc6b63cb82)
+        ;
+
+        
+    
+    
+            var circle_marker_380cc50fee19d7913e6fe8529266e8d3 = L.circleMarker(
+                [30.688232, -88.12653],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_957470b561962ff1f877c107f8c696d3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8cd00fee47bcc0a0fc78bd25f77775e1 = $(`<div id="html_8cd00fee47bcc0a0fc78bd25f77775e1" style="width: 100.0%; height: 100.0%;"><b>I-65 Dauphin Street</b><br><a href='https://api.algotraffic.com/v4/Cameras/6259/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_957470b561962ff1f877c107f8c696d3.setContent(html_8cd00fee47bcc0a0fc78bd25f77775e1);
+            
+        
+
+        circle_marker_380cc50fee19d7913e6fe8529266e8d3.bindPopup(popup_957470b561962ff1f877c107f8c696d3)
+        ;
+
+        
+    
+    
+            var circle_marker_e8e946ed1d81750aba52c6100bef5e51 = L.circleMarker(
+                [30.703808, -88.12335999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_d829881c739836099b4a984cc5b1f8b3 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ec15c681ebdcc5d960ffb61f1a6a9c8c = $(`<div id="html_ec15c681ebdcc5d960ffb61f1a6a9c8c" style="width: 100.0%; height: 100.0%;"><b>I-65 Spring Hill Avenue</b><br><a href='https://api.algotraffic.com/v4/Cameras/6260/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_d829881c739836099b4a984cc5b1f8b3.setContent(html_ec15c681ebdcc5d960ffb61f1a6a9c8c);
+            
+        
+
+        circle_marker_e8e946ed1d81750aba52c6100bef5e51.bindPopup(popup_d829881c739836099b4a984cc5b1f8b3)
+        ;
+
+        
+    
+    
+            var circle_marker_052c7f0227c618b566e499453836aeb8 = L.circleMarker(
+                [30.707058, -88.12237499999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f085a7263f2530826ce0a27d14ce6990 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a19ffb0d5c795895f425eae9352aa0f4 = $(`<div id="html_a19ffb0d5c795895f425eae9352aa0f4" style="width: 100.0%; height: 100.0%;"><b>I-65 Moffet Road</b><br><a href='https://api.algotraffic.com/v4/Cameras/6261/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f085a7263f2530826ce0a27d14ce6990.setContent(html_a19ffb0d5c795895f425eae9352aa0f4);
+            
+        
+
+        circle_marker_052c7f0227c618b566e499453836aeb8.bindPopup(popup_f085a7263f2530826ce0a27d14ce6990)
+        ;
+
+        
+    
+    
+            var circle_marker_2867de1aa1daa53916c1eb5432ab96d9 = L.circleMarker(
+                [30.730745, -88.12030999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f9f31de24dbc7424d81273e8516641b1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1fd6f4c2c3b10b2e175847f623fa9240 = $(`<div id="html_1fd6f4c2c3b10b2e175847f623fa9240" style="width: 100.0%; height: 100.0%;"><b>I-65 MP 7.4</b><br><a href='https://api.algotraffic.com/v4/Cameras/7350/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f9f31de24dbc7424d81273e8516641b1.setContent(html_1fd6f4c2c3b10b2e175847f623fa9240);
+            
+        
+
+        circle_marker_2867de1aa1daa53916c1eb5432ab96d9.bindPopup(popup_f9f31de24dbc7424d81273e8516641b1)
+        ;
+
+        
+    
+    
+            var circle_marker_d160277d7b4b6829581d305b938b76f6 = L.circleMarker(
+                [30.740852, -88.10731],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_9316a106bbdb76f1ac5a91be5ddb8e70 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_848ace6b40d057c2fb3704edea6b5611 = $(`<div id="html_848ace6b40d057c2fb3704edea6b5611" style="width: 100.0%; height: 100.0%;"><b>I-65 US 45</b><br><a href='https://api.algotraffic.com/v4/Cameras/7349/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_9316a106bbdb76f1ac5a91be5ddb8e70.setContent(html_848ace6b40d057c2fb3704edea6b5611);
+            
+        
+
+        circle_marker_d160277d7b4b6829581d305b938b76f6.bindPopup(popup_9316a106bbdb76f1ac5a91be5ddb8e70)
+        ;
+
+        
+    
+    
+            var circle_marker_d1ba96074582d2f117bdc952a4c6abeb = L.circleMarker(
+                [30.752582999999998, -88.09392],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_3f04762b258c185750a1cd9193a3b9f7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a529b3d7f8c1494eecc367569464b3c0 = $(`<div id="html_a529b3d7f8c1494eecc367569464b3c0" style="width: 100.0%; height: 100.0%;"><b>I-65 I-165</b><br><a href='https://api.algotraffic.com/v4/Cameras/7348/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_3f04762b258c185750a1cd9193a3b9f7.setContent(html_a529b3d7f8c1494eecc367569464b3c0);
+            
+        
+
+        circle_marker_d1ba96074582d2f117bdc952a4c6abeb.bindPopup(popup_3f04762b258c185750a1cd9193a3b9f7)
+        ;
+
+        
+    
+    
+            var circle_marker_063be39e99bf3b89f3b1becff0192747 = L.circleMarker(
+                [30.803005, -88.10551],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f4f1a00af649e06a4d71616f4c200591 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ede1f23db8e319c431fbdbf0b8d0a866 = $(`<div id="html_ede1f23db8e319c431fbdbf0b8d0a866" style="width: 100.0%; height: 100.0%;"><b>I-65 AL-158</b><br><a href='https://api.algotraffic.com/v4/Cameras/31016/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f4f1a00af649e06a4d71616f4c200591.setContent(html_ede1f23db8e319c431fbdbf0b8d0a866);
+            
+        
+
+        circle_marker_063be39e99bf3b89f3b1becff0192747.bindPopup(popup_f4f1a00af649e06a4d71616f4c200591)
+        ;
+
+        
+    
+    
+            var circle_marker_6a983dc176d170434d70ae8b75654dc5 = L.circleMarker(
+                [30.748635999999998, -88.089584],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_47c03c8c78f6e5b01ce6933dfb82417d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_668630b3b01001da49ff7d337e1cb58a = $(`<div id="html_668630b3b01001da49ff7d337e1cb58a" style="width: 100.0%; height: 100.0%;"><b>I-165 MP 0.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/7347/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_47c03c8c78f6e5b01ce6933dfb82417d.setContent(html_668630b3b01001da49ff7d337e1cb58a);
+            
+        
+
+        circle_marker_6a983dc176d170434d70ae8b75654dc5.bindPopup(popup_47c03c8c78f6e5b01ce6933dfb82417d)
+        ;
+
+        
+    
+    
+            var circle_marker_a4b59d8b4f5e799d32401dcf5ff1386a = L.circleMarker(
+                [30.727869, -88.073746],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a512585a991850c9c4affe94dcee0a19 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8e21b9cefe3e381ed526f3317d466021 = $(`<div id="html_8e21b9cefe3e381ed526f3317d466021" style="width: 100.0%; height: 100.0%;"><b>I-165 Bay Bridge Road</b><br><a href='https://api.algotraffic.com/v4/Cameras/7346/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a512585a991850c9c4affe94dcee0a19.setContent(html_8e21b9cefe3e381ed526f3317d466021);
+            
+        
+
+        circle_marker_a4b59d8b4f5e799d32401dcf5ff1386a.bindPopup(popup_a512585a991850c9c4affe94dcee0a19)
+        ;
+
+        
+    
+    
+            var circle_marker_c760030c7763f3328940b483f9199f92 = L.circleMarker(
+                [30.733662, -88.04348999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f9dc9b9d38450110466a0fcec3bb4abf = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f5e7ce520489b6339055818da44ef7e1 = $(`<div id="html_f5e7ce520489b6339055818da44ef7e1" style="width: 100.0%; height: 100.0%;"><b>US 90 MP 32.9</b><br><a href='https://api.algotraffic.com/v4/Cameras/6156/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f9dc9b9d38450110466a0fcec3bb4abf.setContent(html_f5e7ce520489b6339055818da44ef7e1);
+            
+        
+
+        circle_marker_c760030c7763f3328940b483f9199f92.bindPopup(popup_f9dc9b9d38450110466a0fcec3bb4abf)
+        ;
+
+        
+    
+    
+            var circle_marker_cde52f0bfc9f0cf05ca5f416ef64c7aa = L.circleMarker(
+                [30.726170999999997, -88.03730999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_66ccb8923a68777faf2c1146d72910c7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c5c2a1d149cce4127f022447886b324f = $(`<div id="html_c5c2a1d149cce4127f022447886b324f" style="width: 100.0%; height: 100.0%;"><b>US 90 MP 33.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/7345/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_66ccb8923a68777faf2c1146d72910c7.setContent(html_c5c2a1d149cce4127f022447886b324f);
+            
+        
+
+        circle_marker_cde52f0bfc9f0cf05ca5f416ef64c7aa.bindPopup(popup_66ccb8923a68777faf2c1146d72910c7)
+        ;
+
+        
+    
+    
+            var circle_marker_c31ce72f1d7120b0d27e94fffab65c07 = L.circleMarker(
+                [30.71551, -88.03349],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_592005e9369a4acf252cbd6d89f08862 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4ca5129d1a581b85a97d4b069015b584 = $(`<div id="html_4ca5129d1a581b85a97d4b069015b584" style="width: 100.0%; height: 100.0%;"><b>US 90 MP 34.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/7344/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_592005e9369a4acf252cbd6d89f08862.setContent(html_4ca5129d1a581b85a97d4b069015b584);
+            
+        
+
+        circle_marker_c31ce72f1d7120b0d27e94fffab65c07.bindPopup(popup_592005e9369a4acf252cbd6d89f08862)
+        ;
+
+        
+    
+    
+            var circle_marker_950bc1726eca572baebb8f4821dd8d30 = L.circleMarker(
+                [30.702301, -88.03246],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_cf74cd2fcf05022d27bbf38e2feff7bc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b22324d4715da12507f8f0d3c3e7e92e = $(`<div id="html_b22324d4715da12507f8f0d3c3e7e92e" style="width: 100.0%; height: 100.0%;"><b>US 90 MP 35.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/7343/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_cf74cd2fcf05022d27bbf38e2feff7bc.setContent(html_b22324d4715da12507f8f0d3c3e7e92e);
+            
+        
+
+        circle_marker_950bc1726eca572baebb8f4821dd8d30.bindPopup(popup_cf74cd2fcf05022d27bbf38e2feff7bc)
+        ;
+
+        
+    
+    
+            var circle_marker_aaa999e8adea304b4c842a2037dea1bb = L.circleMarker(
+                [30.693298, -88.029465],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_e6733f04da787cc31f451a9bc00b4b41 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7337cdcd33b596c3eec0c0bb956ba677 = $(`<div id="html_7337cdcd33b596c3eec0c0bb956ba677" style="width: 100.0%; height: 100.0%;"><b>US 90/98 East Bankhead Tunnel Portal</b><br><a href='https://api.algotraffic.com/v4/Cameras/31326/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_e6733f04da787cc31f451a9bc00b4b41.setContent(html_7337cdcd33b596c3eec0c0bb956ba677);
+            
+        
+
+        circle_marker_aaa999e8adea304b4c842a2037dea1bb.bindPopup(popup_e6733f04da787cc31f451a9bc00b4b41)
+        ;
+
+        
+    
+    
+            var circle_marker_a40c86233fe35f30644e6ea70bbacee9 = L.circleMarker(
+                [30.692384999999998, -88.029144],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_b175d47268bf8eac0c18d4fc400d7768 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_09b059c6f9e0fd0e505e779a071d4ce5 = $(`<div id="html_09b059c6f9e0fd0e505e779a071d4ce5" style="width: 100.0%; height: 100.0%;"><b>US 90/98 I-10</b><br><a href='https://api.algotraffic.com/v4/Cameras/6160/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_b175d47268bf8eac0c18d4fc400d7768.setContent(html_09b059c6f9e0fd0e505e779a071d4ce5);
+            
+        
+
+        circle_marker_a40c86233fe35f30644e6ea70bbacee9.bindPopup(popup_b175d47268bf8eac0c18d4fc400d7768)
+        ;
+
+        
+    
+    
+            var circle_marker_a36c2fcaa617d89849f7e4369fcaf194 = L.circleMarker(
+                [30.689878, -88.04108],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_db8386d66ac5e7cb810403bcdf124184 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4cc29e3bc97ad3e900fb6013dfd6e58f = $(`<div id="html_4cc29e3bc97ad3e900fb6013dfd6e58f" style="width: 100.0%; height: 100.0%;"><b>US 98 West Bankhead Portal</b><br><a href='https://api.algotraffic.com/v4/Cameras/31289/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_db8386d66ac5e7cb810403bcdf124184.setContent(html_4cc29e3bc97ad3e900fb6013dfd6e58f);
+            
+        
+
+        circle_marker_a36c2fcaa617d89849f7e4369fcaf194.bindPopup(popup_db8386d66ac5e7cb810403bcdf124184)
+        ;
+
+        
+    
+    
+            var circle_marker_2e391e22fee2d2ea7b18d279d8127fd5 = L.circleMarker(
+                [30.690382, -88.04021],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_59175047a742432067f2f366f1be0791 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_fb60df369c8c7054b1bc00e0ff26dd28 = $(`<div id="html_fb60df369c8c7054b1bc00e0ff26dd28" style="width: 100.0%; height: 100.0%;"><b>US 98 MP 27.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/6456/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_59175047a742432067f2f366f1be0791.setContent(html_fb60df369c8c7054b1bc00e0ff26dd28);
+            
+        
+
+        circle_marker_2e391e22fee2d2ea7b18d279d8127fd5.bindPopup(popup_59175047a742432067f2f366f1be0791)
+        ;
+
+        
+    
+    
+            var circle_marker_4e641b01074cbd71fb0b31a13f873135 = L.circleMarker(
+                [30.691630999999997, -88.03575],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_1191862bd2a4f9a6b347405417be793a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2be0143cf43b9a37880d1ea2efff82a0 = $(`<div id="html_2be0143cf43b9a37880d1ea2efff82a0" style="width: 100.0%; height: 100.0%;"><b>US 98 MP 27.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/6454/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_1191862bd2a4f9a6b347405417be793a.setContent(html_2be0143cf43b9a37880d1ea2efff82a0);
+            
+        
+
+        circle_marker_4e641b01074cbd71fb0b31a13f873135.bindPopup(popup_1191862bd2a4f9a6b347405417be793a)
+        ;
+
+        
+    
+    
+            var circle_marker_f9758937f07bea6480bf0d7f2016ed1a = L.circleMarker(
+                [30.692259999999997, -88.03347],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_49ad1897fde8c397b1ec0f3d4388cbeb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_bd67bfd0c17c3c0b0e479a812b10a985 = $(`<div id="html_bd67bfd0c17c3c0b0e479a812b10a985" style="width: 100.0%; height: 100.0%;"><b>US 98 MP 27.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/6453/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_49ad1897fde8c397b1ec0f3d4388cbeb.setContent(html_bd67bfd0c17c3c0b0e479a812b10a985);
+            
+        
+
+        circle_marker_f9758937f07bea6480bf0d7f2016ed1a.bindPopup(popup_49ad1897fde8c397b1ec0f3d4388cbeb)
+        ;
+
+        
+    
+    
+            var circle_marker_781bc559f7bcf37a65702f26e568f4a7 = L.circleMarker(
+                [30.692805999999997, -88.03158599999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_07af2a0bd78d4e69454d5af30b8616e0 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5b9fa98800889751269f72cd97bd86d7 = $(`<div id="html_5b9fa98800889751269f72cd97bd86d7" style="width: 100.0%; height: 100.0%;"><b>US 98 MP 27.7</b><br><a href='https://api.algotraffic.com/v4/Cameras/6148/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_07af2a0bd78d4e69454d5af30b8616e0.setContent(html_5b9fa98800889751269f72cd97bd86d7);
+            
+        
+
+        circle_marker_781bc559f7bcf37a65702f26e568f4a7.bindPopup(popup_07af2a0bd78d4e69454d5af30b8616e0)
+        ;
+
+        
+    
+    
+            var circle_marker_a5605c09734701e15a99adbe57177f22 = L.circleMarker(
+                [30.686698999999997, -88.03988],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_d215269cbd46ba72d097316340e1fe32 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_589f5d513380ad22e542db29fb770807 = $(`<div id="html_589f5d513380ad22e542db29fb770807" style="width: 100.0%; height: 100.0%;"><b>Water Street West Ventilation Building</b><br><a href='https://api.algotraffic.com/v4/Cameras/6168/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_d215269cbd46ba72d097316340e1fe32.setContent(html_589f5d513380ad22e542db29fb770807);
+            
+        
+
+        circle_marker_a5605c09734701e15a99adbe57177f22.bindPopup(popup_d215269cbd46ba72d097316340e1fe32)
+        ;
+
+        
+    
+    
+            var circle_marker_c94a773da3fc0dda7e2a6de0a08afe67 = L.circleMarker(
+                [30.69083, -88.03089],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_c7d28561fd728a5b3c4ce53d7c84fd7f = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d25c15fdfe22923a4392827f395593ca = $(`<div id="html_d25c15fdfe22923a4392827f395593ca" style="width: 100.0%; height: 100.0%;"><b>Mobile TMC Security Dunlap Drive</b><br><a href='https://api.algotraffic.com/v4/Cameras/30877/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_c7d28561fd728a5b3c4ce53d7c84fd7f.setContent(html_d25c15fdfe22923a4392827f395593ca);
+            
+        
+
+        circle_marker_c94a773da3fc0dda7e2a6de0a08afe67.bindPopup(popup_c7d28561fd728a5b3c4ce53d7c84fd7f)
+        ;
+
+        
+    
+    
+            var circle_marker_5bfca3a4ce1ed595c205991d5ef1f368 = L.circleMarker(
+                [30.6889, -88.0155],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_72d7f30fc126a5d28bce0cbddc5a1aba = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_eef3cffe6c5bcfffdf6cfc4add465807 = $(`<div id="html_eef3cffe6c5bcfffdf6cfc4add465807" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 28.4</b><br><a href='https://api.algotraffic.com/v4/Cameras/6201/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_72d7f30fc126a5d28bce0cbddc5a1aba.setContent(html_eef3cffe6c5bcfffdf6cfc4add465807);
+            
+        
+
+        circle_marker_5bfca3a4ce1ed595c205991d5ef1f368.bindPopup(popup_72d7f30fc126a5d28bce0cbddc5a1aba)
+        ;
+
+        
+    
+    
+            var circle_marker_3768f197ba84c8533b4df119d5a56252 = L.circleMarker(
+                [30.688299999999998, -88.01231],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_98244fdf7701af9ba49bf5a9180ff323 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_a4ecd88eea938214bb82269735b6e6b3 = $(`<div id="html_a4ecd88eea938214bb82269735b6e6b3" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 28.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/6181/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_98244fdf7701af9ba49bf5a9180ff323.setContent(html_a4ecd88eea938214bb82269735b6e6b3);
+            
+        
+
+        circle_marker_3768f197ba84c8533b4df119d5a56252.bindPopup(popup_98244fdf7701af9ba49bf5a9180ff323)
+        ;
+
+        
+    
+    
+            var circle_marker_18e5f70770ff083e743611adf74583f8 = L.circleMarker(
+                [30.684199999999997, -87.998924],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_5513f5d739481053bc830052104c0bee = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5121a4f577a5b7d663826eeacb1ce0d1 = $(`<div id="html_5121a4f577a5b7d663826eeacb1ce0d1" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 29.4</b><br><a href='https://api.algotraffic.com/v4/Cameras/6200/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_5513f5d739481053bc830052104c0bee.setContent(html_5121a4f577a5b7d663826eeacb1ce0d1);
+            
+        
+
+        circle_marker_18e5f70770ff083e743611adf74583f8.bindPopup(popup_5513f5d739481053bc830052104c0bee)
+        ;
+
+        
+    
+    
+            var circle_marker_f1039e5877d219ce705e7abf9a36da50 = L.circleMarker(
+                [30.684237, -87.99722],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_0e9741518cf4f3eb5e005567e3881efa = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_7dda9fbbaa58db4a51a090cae7e61fae = $(`<div id="html_7dda9fbbaa58db4a51a090cae7e61fae" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 29.5</b><br><a href='https://api.algotraffic.com/v4/Cameras/6183/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_0e9741518cf4f3eb5e005567e3881efa.setContent(html_7dda9fbbaa58db4a51a090cae7e61fae);
+            
+        
+
+        circle_marker_f1039e5877d219ce705e7abf9a36da50.bindPopup(popup_0e9741518cf4f3eb5e005567e3881efa)
+        ;
+
+        
+    
+    
+            var circle_marker_2055f5cc29b6eb5297fd13b3d084b42d = L.circleMarker(
+                [30.680947999999997, -87.99055],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_b6fbd11ee54519fa79258500457360bb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e4847abb56c8fbc5cb7c7f7913478063 = $(`<div id="html_e4847abb56c8fbc5cb7c7f7913478063" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 30.0</b><br><a href='https://api.algotraffic.com/v4/Cameras/7340/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_b6fbd11ee54519fa79258500457360bb.setContent(html_e4847abb56c8fbc5cb7c7f7913478063);
+            
+        
+
+        circle_marker_2055f5cc29b6eb5297fd13b3d084b42d.bindPopup(popup_b6fbd11ee54519fa79258500457360bb)
+        ;
+
+        
+    
+    
+            var circle_marker_09b23362c0c5ea055b23e0cda35ad629 = L.circleMarker(
+                [30.6774, -87.9867],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_857048e4e6d296a957bd5bf3f0840fc1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ef48f17b44f589f547430f6091095df2 = $(`<div id="html_ef48f17b44f589f547430f6091095df2" style="width: 100.0%; height: 100.0%;"><b>I-10 US 90/98</b><br><a href='https://api.algotraffic.com/v4/Cameras/6199/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_857048e4e6d296a957bd5bf3f0840fc1.setContent(html_ef48f17b44f589f547430f6091095df2);
+            
+        
+
+        circle_marker_09b23362c0c5ea055b23e0cda35ad629.bindPopup(popup_857048e4e6d296a957bd5bf3f0840fc1)
+        ;
+
+        
+    
+    
+            var circle_marker_b9e1310049930b51877ac6a42972c518 = L.circleMarker(
+                [30.67356, -87.97996499999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_7f35aa72952354afeae0085d0b823e01 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_209b3ac43e6fc22c71e095416126c32c = $(`<div id="html_209b3ac43e6fc22c71e095416126c32c" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 30.7</b><br><a href='https://api.algotraffic.com/v4/Cameras/6184/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_7f35aa72952354afeae0085d0b823e01.setContent(html_209b3ac43e6fc22c71e095416126c32c);
+            
+        
+
+        circle_marker_b9e1310049930b51877ac6a42972c518.bindPopup(popup_7f35aa72952354afeae0085d0b823e01)
+        ;
+
+        
+    
+    
+            var circle_marker_b8151e25e8ec841766db9f20e917783d = L.circleMarker(
+                [30.672396, -87.98021],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_e042968b4c4879d760139c082d73a8dc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_8bb653215f5f3c199df30833da2c35af = $(`<div id="html_8bb653215f5f3c199df30833da2c35af" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 30.8</b><br><a href='https://api.algotraffic.com/v4/Cameras/6198/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_e042968b4c4879d760139c082d73a8dc.setContent(html_8bb653215f5f3c199df30833da2c35af);
+            
+        
+
+        circle_marker_b8151e25e8ec841766db9f20e917783d.bindPopup(popup_e042968b4c4879d760139c082d73a8dc)
+        ;
+
+        
+    
+    
+            var circle_marker_a28a7345e374da5e30a2db218079e427 = L.circleMarker(
+                [30.668777, -87.97071],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_6ab20e09d054e8080675e115d6454826 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6babe65e4530d1da8b71539dc757463b = $(`<div id="html_6babe65e4530d1da8b71539dc757463b" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 31.4</b><br><a href='https://api.algotraffic.com/v4/Cameras/6185/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_6ab20e09d054e8080675e115d6454826.setContent(html_6babe65e4530d1da8b71539dc757463b);
+            
+        
+
+        circle_marker_a28a7345e374da5e30a2db218079e427.bindPopup(popup_6ab20e09d054e8080675e115d6454826)
+        ;
+
+        
+    
+    
+            var circle_marker_baf63e8e33990ada06b94054ad3caa5f = L.circleMarker(
+                [30.66499, -87.96432999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_79f94cd77cb8391e19772e689b927dfc = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_4ba70de83d5452212e284e32222c480a = $(`<div id="html_4ba70de83d5452212e284e32222c480a" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 31.9</b><br><a href='https://api.algotraffic.com/v4/Cameras/6197/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_79f94cd77cb8391e19772e689b927dfc.setContent(html_4ba70de83d5452212e284e32222c480a);
+            
+        
+
+        circle_marker_baf63e8e33990ada06b94054ad3caa5f.bindPopup(popup_79f94cd77cb8391e19772e689b927dfc)
+        ;
+
+        
+    
+    
+            var circle_marker_cf2f16406fb8681ed3747266e7beca5b = L.circleMarker(
+                [30.664717, -87.9607],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_841d0d7e28f8177a002c92a0be825a6d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_86c0af3548be412776509e8632ede593 = $(`<div id="html_86c0af3548be412776509e8632ede593" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 32.1</b><br><a href='https://api.algotraffic.com/v4/Cameras/6186/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_841d0d7e28f8177a002c92a0be825a6d.setContent(html_86c0af3548be412776509e8632ede593);
+            
+        
+
+        circle_marker_cf2f16406fb8681ed3747266e7beca5b.bindPopup(popup_841d0d7e28f8177a002c92a0be825a6d)
+        ;
+
+        
+    
+    
+            var circle_marker_0e87dedca0b752f4608ac6f1d3de246f = L.circleMarker(
+                [30.6637, -87.9601],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a3eb2a74c2ece36cebbb9ea74a43f5c7 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_38902f470acfd9ef6886f12cbd556c58 = $(`<div id="html_38902f470acfd9ef6886f12cbd556c58" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 32.2</b><br><a href='https://api.algotraffic.com/v4/Cameras/6196/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a3eb2a74c2ece36cebbb9ea74a43f5c7.setContent(html_38902f470acfd9ef6886f12cbd556c58);
+            
+        
+
+        circle_marker_0e87dedca0b752f4608ac6f1d3de246f.bindPopup(popup_a3eb2a74c2ece36cebbb9ea74a43f5c7)
+        ;
+
+        
+    
+    
+            var circle_marker_8b642b94f02c9a42e32923220c797be3 = L.circleMarker(
+                [30.661299999999997, -87.9506],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a47a371f803835ab242e6b14f390d4fb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f293d41eb6b407ffe6ffb3ed80e27a1b = $(`<div id="html_f293d41eb6b407ffe6ffb3ed80e27a1b" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 32.7</b><br><a href='https://api.algotraffic.com/v4/Cameras/6195/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a47a371f803835ab242e6b14f390d4fb.setContent(html_f293d41eb6b407ffe6ffb3ed80e27a1b);
+            
+        
+
+        circle_marker_8b642b94f02c9a42e32923220c797be3.bindPopup(popup_a47a371f803835ab242e6b14f390d4fb)
+        ;
+
+        
+    
+    
+            var circle_marker_cfb7542e7f91d87e5e35b36cd731560a = L.circleMarker(
+                [30.65963, -87.940704],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_678b84d284cabc57804a8a82e5c063da = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b3f344348027a25caa35fe9474e96edf = $(`<div id="html_b3f344348027a25caa35fe9474e96edf" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 33.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/6187/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_678b84d284cabc57804a8a82e5c063da.setContent(html_b3f344348027a25caa35fe9474e96edf);
+            
+        
+
+        circle_marker_cfb7542e7f91d87e5e35b36cd731560a.bindPopup(popup_678b84d284cabc57804a8a82e5c063da)
+        ;
+
+        
+    
+    
+            var circle_marker_9d1fd9d0ce4a14ac2ffc189cb41818a4 = L.circleMarker(
+                [30.65864, -87.94001999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_6776cecb81dda9da39c5d7a552aabd7e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_5bfb617a697f39232798eef13302ae5d = $(`<div id="html_5bfb617a697f39232798eef13302ae5d" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 33.4</b><br><a href='https://api.algotraffic.com/v4/Cameras/6194/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_6776cecb81dda9da39c5d7a552aabd7e.setContent(html_5bfb617a697f39232798eef13302ae5d);
+            
+        
+
+        circle_marker_9d1fd9d0ce4a14ac2ffc189cb41818a4.bindPopup(popup_6776cecb81dda9da39c5d7a552aabd7e)
+        ;
+
+        
+    
+    
+            var circle_marker_3e769da4ee80d42a0c8088de471bc925 = L.circleMarker(
+                [30.657051, -87.93046],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_7cef150e509e5804d948570b6e0685e4 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_9c522794bedcee987e97fe8e0e6e2cfc = $(`<div id="html_9c522794bedcee987e97fe8e0e6e2cfc" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 34.0</b><br><a href='https://api.algotraffic.com/v4/Cameras/6193/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_7cef150e509e5804d948570b6e0685e4.setContent(html_9c522794bedcee987e97fe8e0e6e2cfc);
+            
+        
+
+        circle_marker_3e769da4ee80d42a0c8088de471bc925.bindPopup(popup_7cef150e509e5804d948570b6e0685e4)
+        ;
+
+        
+    
+    
+            var circle_marker_fffa9dac847182b82336559ab3639040 = L.circleMarker(
+                [30.6558, -87.9283],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_adf0bc08cbdc103c40dc108ad9af5f46 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3cef95f8e88c77a7d78ba9e95198bbe8 = $(`<div id="html_3cef95f8e88c77a7d78ba9e95198bbe8" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 34.2</b><br><a href='https://api.algotraffic.com/v4/Cameras/6192/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_adf0bc08cbdc103c40dc108ad9af5f46.setContent(html_3cef95f8e88c77a7d78ba9e95198bbe8);
+            
+        
+
+        circle_marker_fffa9dac847182b82336559ab3639040.bindPopup(popup_adf0bc08cbdc103c40dc108ad9af5f46)
+        ;
+
+        
+    
+    
+            var circle_marker_f1ff029b16aee82c9bffe5b6da9b995d = L.circleMarker(
+                [30.65535, -87.91991399999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_59857a082bcceda97ccf2ed37526b259 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_2832dde8d928b616ce7a871236021f68 = $(`<div id="html_2832dde8d928b616ce7a871236021f68" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 34.6</b><br><a href='https://api.algotraffic.com/v4/Cameras/6188/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_59857a082bcceda97ccf2ed37526b259.setContent(html_2832dde8d928b616ce7a871236021f68);
+            
+        
+
+        circle_marker_f1ff029b16aee82c9bffe5b6da9b995d.bindPopup(popup_59857a082bcceda97ccf2ed37526b259)
+        ;
+
+        
+    
+    
+            var circle_marker_d0f631b36d15433d138607dd045f85bb = L.circleMarker(
+                [30.655199999999997, -87.91499999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f186ca406fb3c3df691f26889ceff71b = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_16c44f41186b150db3726f41336c18b6 = $(`<div id="html_16c44f41186b150db3726f41336c18b6" style="width: 100.0%; height: 100.0%;"><b>I-10 Exit 35A</b><br><a href='https://api.algotraffic.com/v4/Cameras/6191/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f186ca406fb3c3df691f26889ceff71b.setContent(html_16c44f41186b150db3726f41336c18b6);
+            
+        
+
+        circle_marker_d0f631b36d15433d138607dd045f85bb.bindPopup(popup_f186ca406fb3c3df691f26889ceff71b)
+        ;
+
+        
+    
+    
+            var circle_marker_78cdb80aa079cd99e71b2d27fcf02095 = L.circleMarker(
+                [30.658848, -87.89205],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_00bc5df2c7a6b183274e2b5186499c71 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_274f8f5302f673d315ca46d827a007c9 = $(`<div id="html_274f8f5302f673d315ca46d827a007c9" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 36.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/6189/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_00bc5df2c7a6b183274e2b5186499c71.setContent(html_274f8f5302f673d315ca46d827a007c9);
+            
+        
+
+        circle_marker_78cdb80aa079cd99e71b2d27fcf02095.bindPopup(popup_00bc5df2c7a6b183274e2b5186499c71)
+        ;
+
+        
+    
+    
+            var circle_marker_75b8e95554b0c5607ed39473c1058982 = L.circleMarker(
+                [30.660356999999998, -87.879745],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_2684ef2d776166944f405f0a5331fe91 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1677a977ce85f5a9d5749ad582bacdac = $(`<div id="html_1677a977ce85f5a9d5749ad582bacdac" style="width: 100.0%; height: 100.0%;"><b>I-10 MP 37.0</b><br><a href='https://api.algotraffic.com/v4/Cameras/6190/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_2684ef2d776166944f405f0a5331fe91.setContent(html_1677a977ce85f5a9d5749ad582bacdac);
+            
+        
+
+        circle_marker_75b8e95554b0c5607ed39473c1058982.bindPopup(popup_2684ef2d776166944f405f0a5331fe91)
+        ;
+
+        
+    
+    
+            var circle_marker_0eaa03afc7ad3e78df9b0531a8b9d9b3 = L.circleMarker(
+                [30.663406, -87.85228],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_6d6898ddd2e3f48172af29a76d780fdd = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0bef353a147d35637e29273822beaedb = $(`<div id="html_0bef353a147d35637e29273822beaedb" style="width: 100.0%; height: 100.0%;"><b>I-10 AL 181</b><br><a href='https://api.algotraffic.com/v4/Cameras/6434/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_6d6898ddd2e3f48172af29a76d780fdd.setContent(html_0bef353a147d35637e29273822beaedb);
+            
+        
+
+        circle_marker_0eaa03afc7ad3e78df9b0531a8b9d9b3.bindPopup(popup_6d6898ddd2e3f48172af29a76d780fdd)
+        ;
+
+        
+    
+    
+            var circle_marker_771004a0beb8a63f66c62ed38c073bb7 = L.circleMarker(
+                [30.651982999999998, -87.760544],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_50a8ae1977cd603db3f3e24305bc0e57 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_6e7061f1b114759849f78d69b1b2c651 = $(`<div id="html_6e7061f1b114759849f78d69b1b2c651" style="width: 100.0%; height: 100.0%;"><b>I-10 AL 59</b><br><a href='https://api.algotraffic.com/v4/Cameras/6245/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_50a8ae1977cd603db3f3e24305bc0e57.setContent(html_6e7061f1b114759849f78d69b1b2c651);
+            
+        
+
+        circle_marker_771004a0beb8a63f66c62ed38c073bb7.bindPopup(popup_50a8ae1977cd603db3f3e24305bc0e57)
+        ;
+
+        
+    
+    
+            var circle_marker_396827e3d28eda692fe028c8b027448f = L.circleMarker(
+                [30.948777999999997, -87.857376],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_21df3f15bef24f369d948a3365fb5a05 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_aea78dce59a6ae2fcac8398fa29eca47 = $(`<div id="html_aea78dce59a6ae2fcac8398fa29eca47" style="width: 100.0%; height: 100.0%;"><b>I-65 AL 225</b><br><a href='https://api.algotraffic.com/v4/Cameras/6449/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_21df3f15bef24f369d948a3365fb5a05.setContent(html_aea78dce59a6ae2fcac8398fa29eca47);
+            
+        
+
+        circle_marker_396827e3d28eda692fe028c8b027448f.bindPopup(popup_21df3f15bef24f369d948a3365fb5a05)
+        ;
+
+        
+    
+    
+            var circle_marker_b6eb45be94c9e8a1e56ea4d928d80435 = L.circleMarker(
+                [30.964207, -87.75936],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_43b33631de64ec9beaf6f052b11a5541 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_97df542da17e095c908af8f21fdcd906 = $(`<div id="html_97df542da17e095c908af8f21fdcd906" style="width: 100.0%; height: 100.0%;"><b>I-65 AL 287</b><br><a href='https://api.algotraffic.com/v4/Cameras/6451/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_43b33631de64ec9beaf6f052b11a5541.setContent(html_97df542da17e095c908af8f21fdcd906);
+            
+        
+
+        circle_marker_b6eb45be94c9e8a1e56ea4d928d80435.bindPopup(popup_43b33631de64ec9beaf6f052b11a5541)
+        ;
+
+        
+    
+    
+            var circle_marker_079a434a66aee185f69f7340d23fe783 = L.circleMarker(
+                [30.668518, -87.91095],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_9d3377549a5fd7f7292e630312e9fa3e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_52b1c90557db378eaa958d6ba55a6224 = $(`<div id="html_52b1c90557db378eaa958d6ba55a6224" style="width: 100.0%; height: 100.0%;"><b>US 31 US 90</b><br><a href='https://api.algotraffic.com/v4/Cameras/7322/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_9d3377549a5fd7f7292e630312e9fa3e.setContent(html_52b1c90557db378eaa958d6ba55a6224);
+            
+        
+
+        circle_marker_079a434a66aee185f69f7340d23fe783.bindPopup(popup_9d3377549a5fd7f7292e630312e9fa3e)
+        ;
+
+        
+    
+    
+            var circle_marker_7de8cb7c391066b3b40a57ccb4e154a8 = L.circleMarker(
+                [30.675642, -87.97046999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f515410eb5c055f963a71d5396dd25fe = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_ff0deff2966f19215b51f78bc16e2907 = $(`<div id="html_ff0deff2966f19215b51f78bc16e2907" style="width: 100.0%; height: 100.0%;"><b>US 90/98 MP 39.8</b><br><a href='https://api.algotraffic.com/v4/Cameras/6162/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f515410eb5c055f963a71d5396dd25fe.setContent(html_ff0deff2966f19215b51f78bc16e2907);
+            
+        
+
+        circle_marker_7de8cb7c391066b3b40a57ccb4e154a8.bindPopup(popup_f515410eb5c055f963a71d5396dd25fe)
+        ;
+
+        
+    
+    
+            var circle_marker_377579b8b0c6c49e2acb9a65663f1792 = L.circleMarker(
+                [30.667063, -87.92114],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_295c1e6945e7d349d1ab96cf45ddb5cb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_d2c37946874b1b1d49accc481eef8ffb = $(`<div id="html_d2c37946874b1b1d49accc481eef8ffb" style="width: 100.0%; height: 100.0%;"><b>US 90/98 US 90/US 98 Split</b><br><a href='https://api.algotraffic.com/v4/Cameras/6163/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_295c1e6945e7d349d1ab96cf45ddb5cb.setContent(html_d2c37946874b1b1d49accc481eef8ffb);
+            
+        
+
+        circle_marker_377579b8b0c6c49e2acb9a65663f1792.bindPopup(popup_295c1e6945e7d349d1ab96cf45ddb5cb)
+        ;
+
+        
+    
+    
+            var circle_marker_4ace35f99db62f87d50549751bbf299b = L.circleMarker(
+                [30.655299999999997, -87.9075],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_9f2092085f3c8deb49a34a6a2b688bff = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e47610a4b327c23f0cbd3b2e07b80223 = $(`<div id="html_e47610a4b327c23f0cbd3b2e07b80223" style="width: 100.0%; height: 100.0%;"><b>US 90 I-10 Eastbound/Jubilee Square</b><br><a href='https://api.algotraffic.com/v4/Cameras/6165/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_9f2092085f3c8deb49a34a6a2b688bff.setContent(html_e47610a4b327c23f0cbd3b2e07b80223);
+            
+        
+
+        circle_marker_4ace35f99db62f87d50549751bbf299b.bindPopup(popup_9f2092085f3c8deb49a34a6a2b688bff)
+        ;
+
+        
+    
+    
+            var circle_marker_011b09329e27a723ff44c7db1fb90386 = L.circleMarker(
+                [30.6542, -87.9117],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_d25b46fe20e8fde987a96aa9fad90d7e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_db196992d2d6602d64d19388e27ce4f3 = $(`<div id="html_db196992d2d6602d64d19388e27ce4f3" style="width: 100.0%; height: 100.0%;"><b>US 98 I-10 Eastbound Ramp/US 90</b><br><a href='https://api.algotraffic.com/v4/Cameras/6166/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_d25b46fe20e8fde987a96aa9fad90d7e.setContent(html_db196992d2d6602d64d19388e27ce4f3);
+            
+        
+
+        circle_marker_011b09329e27a723ff44c7db1fb90386.bindPopup(popup_d25b46fe20e8fde987a96aa9fad90d7e)
+        ;
+
+        
+    
+    
+            var circle_marker_92304dc26cfd860d958280269a2146d9 = L.circleMarker(
+                [30.651042999999998, -87.91226999999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a73b9fa82f36acbce1ad707be7641ae1 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_e7bad7e32e79a1f19d867bdcb18f99fa = $(`<div id="html_e7bad7e32e79a1f19d867bdcb18f99fa" style="width: 100.0%; height: 100.0%;"><b>US 98 MP 36.3</b><br><a href='https://api.algotraffic.com/v4/Cameras/6167/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a73b9fa82f36acbce1ad707be7641ae1.setContent(html_e7bad7e32e79a1f19d867bdcb18f99fa);
+            
+        
+
+        circle_marker_92304dc26cfd860d958280269a2146d9.bindPopup(popup_a73b9fa82f36acbce1ad707be7641ae1)
+        ;
+
+        
+    
+    
+            var circle_marker_83301cb51bb914424f1d9144741652e4 = L.circleMarker(
+                [30.643517, -87.91317],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_8a5e6a5bf73cd9e9486ed44638d9e38a = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1e916aa54a55cec2b76dd0a1de8b0b28 = $(`<div id="html_1e916aa54a55cec2b76dd0a1de8b0b28" style="width: 100.0%; height: 100.0%;"><b>US 98 Van Buren Street</b><br><a href='https://api.algotraffic.com/v4/Cameras/7318/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_8a5e6a5bf73cd9e9486ed44638d9e38a.setContent(html_1e916aa54a55cec2b76dd0a1de8b0b28);
+            
+        
+
+        circle_marker_83301cb51bb914424f1d9144741652e4.bindPopup(popup_8a5e6a5bf73cd9e9486ed44638d9e38a)
+        ;
+
+        
+    
+    
+            var circle_marker_e63c91b03a7abba7e8ea558bc6714098 = L.circleMarker(
+                [30.632486, -87.911514],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_f4a97f28a29d81312cae4b0e65c59472 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_f364df911034b2c15025d02d042c7010 = $(`<div id="html_f364df911034b2c15025d02d042c7010" style="width: 100.0%; height: 100.0%;"><b>US 98 Main Street/CR 11</b><br><a href='https://api.algotraffic.com/v4/Cameras/7324/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_f4a97f28a29d81312cae4b0e65c59472.setContent(html_f364df911034b2c15025d02d042c7010);
+            
+        
+
+        circle_marker_e63c91b03a7abba7e8ea558bc6714098.bindPopup(popup_f4a97f28a29d81312cae4b0e65c59472)
+        ;
+
+        
+    
+    
+            var circle_marker_a92524a65151ba21b27ff81fcbdeceee = L.circleMarker(
+                [30.618599, -87.90517],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_4096ea4bac60481fd513332186753adb = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_0c7d443e1d44fade8dd75922c2eb8ff1 = $(`<div id="html_0c7d443e1d44fade8dd75922c2eb8ff1" style="width: 100.0%; height: 100.0%;"><b>US 98 Whispering Pines Road</b><br><a href='https://api.algotraffic.com/v4/Cameras/7323/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_4096ea4bac60481fd513332186753adb.setContent(html_0c7d443e1d44fade8dd75922c2eb8ff1);
+            
+        
+
+        circle_marker_a92524a65151ba21b27ff81fcbdeceee.bindPopup(popup_4096ea4bac60481fd513332186753adb)
+        ;
+
+        
+    
+    
+            var circle_marker_cf2dedf034e1fb8ea657dfd55891a8cd = L.circleMarker(
+                [30.567964999999997, -87.89437],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_a93a09d7760501b9525ac98a928578f8 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_876e3f8f7bc62f8f91bf76b3d9c3d307 = $(`<div id="html_876e3f8f7bc62f8f91bf76b3d9c3d307" style="width: 100.0%; height: 100.0%;"><b>US 98 Rock Creek Parkway</b><br><a href='https://api.algotraffic.com/v4/Cameras/7315/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_a93a09d7760501b9525ac98a928578f8.setContent(html_876e3f8f7bc62f8f91bf76b3d9c3d307);
+            
+        
+
+        circle_marker_cf2dedf034e1fb8ea657dfd55891a8cd.bindPopup(popup_a93a09d7760501b9525ac98a928578f8)
+        ;
+
+        
+    
+    
+            var circle_marker_6b8dd5a1d481e87f525dc8ae8da31f85 = L.circleMarker(
+                [30.54551, -87.88904],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_c8b85845b9430470cdc7abb7b800cda6 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_3cae1cdf4157514f7ce1679ae0f59143 = $(`<div id="html_3cae1cdf4157514f7ce1679ae0f59143" style="width: 100.0%; height: 100.0%;"><b>US 98 Homestead Ave/AL 104</b><br><a href='https://api.algotraffic.com/v4/Cameras/7317/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_c8b85845b9430470cdc7abb7b800cda6.setContent(html_3cae1cdf4157514f7ce1679ae0f59143);
+            
+        
+
+        circle_marker_6b8dd5a1d481e87f525dc8ae8da31f85.bindPopup(popup_c8b85845b9430470cdc7abb7b800cda6)
+        ;
+
+        
+    
+    
+            var circle_marker_83b1cf0b2d8afa9cb1c75e0011516787 = L.circleMarker(
+                [30.523708, -87.886116],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_3a04388f964d1e7bd157099cb3e6ce0d = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_1ec22855302ca59968aac81b9292f56a = $(`<div id="html_1ec22855302ca59968aac81b9292f56a" style="width: 100.0%; height: 100.0%;"><b>US 98 Fairhope Ave/CR 48</b><br><a href='https://api.algotraffic.com/v4/Cameras/7320/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_3a04388f964d1e7bd157099cb3e6ce0d.setContent(html_1ec22855302ca59968aac81b9292f56a);
+            
+        
+
+        circle_marker_83b1cf0b2d8afa9cb1c75e0011516787.bindPopup(popup_3a04388f964d1e7bd157099cb3e6ce0d)
+        ;
+
+        
+    
+    
+            var circle_marker_aac6c4a6ec11918791325e357c023db3 = L.circleMarker(
+                [30.647173, -87.75986499999999],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_cdb772daf5b2529aaf12580000bb450e = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_c17670d95787f38ffe03ff220952f805 = $(`<div id="html_c17670d95787f38ffe03ff220952f805" style="width: 100.0%; height: 100.0%;"><b>AL 59 Flowerwood Rd</b><br><a href='https://api.algotraffic.com/v4/Cameras/30948/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_cdb772daf5b2529aaf12580000bb450e.setContent(html_c17670d95787f38ffe03ff220952f805);
+            
+        
+
+        circle_marker_aac6c4a6ec11918791325e357c023db3.bindPopup(popup_cdb772daf5b2529aaf12580000bb450e)
+        ;
+
+        
+    
+    
+            var circle_marker_8d2f95c4a88bbcdf6493c737859563f9 = L.circleMarker(
+                [30.26989, -87.58627],
+                {"bubblingMouseEvents": true, "color": "#d93025", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#d93025", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5, "stroke": true, "weight": 3}
+            ).addTo(map_38b96fd0d873072e9d3abcbdf7a2e65e);
+        
+    
+        var popup_d0f9d95bb055bb002e4d56c2303c7340 = L.popup({
+  "maxWidth": 250,
+});
+
+        
+            
+                var html_b20663eac85f4ec248f8508a0f07d450 = $(`<div id="html_b20663eac85f4ec248f8508a0f07d450" style="width: 100.0%; height: 100.0%;"><b>AL 182 AL 161</b><br><a href='https://api.algotraffic.com/v4/Cameras/7314/snapshot.jpg' target='_blank'>View Stream</a></div>`)[0];
+                popup_d0f9d95bb055bb002e4d56c2303c7340.setContent(html_b20663eac85f4ec248f8508a0f07d450);
+            
+        
+
+        circle_marker_8d2f95c4a88bbcdf6493c737859563f9.bindPopup(popup_d0f9d95bb055bb002e4d56c2303c7340)
+        ;
+
+        
+    
+</script>
+</html>
